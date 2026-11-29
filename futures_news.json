@@ -1,238 +1,294 @@
 {
-  "updated_at": "2026-11-29T21:46:14.224590+09:00",
-  "update_time_kr": "2026-11-29 21:46",
+  "updated_at": "2026-11-30T06:01:15.162960+09:00",
+  "update_time_kr": "2026-11-30 06:01",
   "all_news": [
+    {
+      "title": "[11.30(월) 월요일 장 전망] 주말 종합 · 이번 주 시장 관전 포인트",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xakllR2dxQzdIbk1wXzFzVWgtMzBwZmdJWXY5ZmxnVWlDYk4xNE1KUVdHSXhXblAwTEhSS01xUXJHVkxhcTVlVWlvUzhxRU1ZSWxTYm1Ea3ptdnE0Y3NseDJuVXNNZzJNeDlTdXlwb0lnckpPVFJwZw?oc=5",
+      "source": "주달",
+      "time": "59분 전",
+      "timestamp": 1795982493.0
+    },
+    {
+      "title": "금 가격이 오늘(11월 30일) 급등하여 주 초반에 온스당 3,660달러에 근접했습니다.",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeTVQeUNKbjlGU0FtdXdCcnY4bHBUREJySDA2YV9nVE9fbDBuNXpfRXhRcFZjZ3d3QmJyYXRxZldFaG4zaElhclREd3JDYlVrMjVUdi1TTFY3V1NhMzViWjNQTHFGZEozU2lMdXZJMnRVQlBPTFMxMV9xTWFKMF81cFlTQVVrbGQzbnFWUnlSN0RiX1RDbC04N1A5YURhMkpqSFBR?oc=5",
+      "source": "Vietnam.vn",
+      "time": "2시간 전",
+      "timestamp": 1795978863.0
+    },
+    {
+      "title": "코인 선물시장 24시간 동안 3292억원 규모 청산…롱 비중 57.3%",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lOE9JVkRFZktMV2RVMm41NFlZZ0xMMFZGZ3pkQ2VEZVZIMXVfX19aOUVKZWNiTGctQmtXdlRXUzFfWERXdF9YSHdHSTE?oc=5",
+      "source": "이코노미블록",
+      "time": "5시간 전",
+      "timestamp": 1795966200.0
+    },
+    {
+      "title": "OPEC+ 감산도 증산도 못 한다…이란전쟁에 산유국 균열",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHWWMwbkhUaGhvRU94ZW5PRmdTeWdNOUlkdHdGZlo0RW1HSkJnSk83X2lhRmJCdHQybjRRM3BobUQwSDJXSjRRbWM0VUpudDBDNF9xNVQ4WWp1ZkFjNFJpdWJDVVBEal9lNlE?oc=5",
+      "source": "OBC 뉴스",
+      "time": "7시간 전",
+      "timestamp": 1795959402.0
+    },
+    {
+      "title": "추수감사절 앞두고 인플레이션 재부각…미국 부채 부담 증가 속 중국의 금 매수, 서방의 매도 상쇄",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUEoyYjhrV3BCRm9RT0pQRlk2V2lObEhJUE5yb0hXZ0xOSVQweVBSc0dTNklUbnVxOXFKTkZnU01NWXFLRWVFWlZxZ3dvQWE0MkZOZ2VwZVFuRGJuNFU4N0ZhOWVGQ3dkYl9jeUdSUV9VU2ZadWE0ejBlX2dUVmplWlQ4TlNLaFJCeEd1dDFmT3BKZVRBZ1NyQ3RMOGFsX1YwbWVObVAzdjlfd2lGYUdUS3o5eUNOMHg5T05KX1V2dHhMN2lpeWRJN1VTNTNvWXgyZGIzMnlBUjd6R1RKWUlUbmhR?oc=5",
+      "source": "VT Markets",
+      "time": "8시간 전",
+      "timestamp": 1795955048.0
+    },
+    {
+      "title": "금·은·구리의 반전 캔들, 과매도 구간 시사…랠리 트레이드 기회 조성",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY1VoT2gybXlGYTlmTDZ5b3BxOUdUaVdta3NhcUlXTGZuYWRkM21KYmM3N2RHQ25Qdmt2SmtCQU1fNUZXcXg0aW5nNmZDSHNDbDFyb0ZTME9UOEYwNHdyOUs4djRFZHFvS1VsbGdnUm1QVzE0QkxzcEZ0dnJBSDktN3dQdEpCN1lfdHllSjZTQmNNYzBKMG5mdlVQREpYZ3EyWEJ0TFAwXzJsYXM3emM0V2hORTkyWVV1dDV2WmlubHRFQWxtYUdwUzg3dEVtVGNM?oc=5",
+      "source": "VT Markets",
+      "time": "8시간 전",
+      "timestamp": 1795955047.0
+    },
     {
       "title": "[속보] OPEC+ 동결 합의했는데…호르무즈 유조선 2척 폭발",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1DZFQwVkNfb256eG5abWh6bU5uSGdzYVExN3RBMmRlSzJXQURHUlhSalBtZkZkWFNyOGVZMk8wbW5CQTlpMnJDWXBn?oc=5",
       "source": "코인리더스",
-      "time": "1시간 전",
+      "time": "9시간 전",
       "timestamp": 1795950960.0
     },
     {
       "title": "비트코인 '가짜 바닥' 공포…금 13년 만의 과매도에 5만 5,000달러 저점도 의심",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ISHo2NEltcjQ4Q1ZjR1VpRzRHX1oxWFB4c05sQmZNQ0ZZM29rYTBYb3RBMUpUWUZvZjdjak5Mc3JtbHRhNUgxajBR?oc=5",
       "source": "코인리더스",
-      "time": "2시간 전",
+      "time": "10시간 전",
       "timestamp": 1795948980.0
     },
     {
       "title": "바이낸스, 상장 전 선물은 주식 아닌 파생계약",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqMjNzcmpMekNLelVCXzBLWGdZQ1o3a1RtWUkxTDI0a056eV9xa1F5OXU2WU9ldmdyclV6V3RBMEN4RU1IOXYzc0QtVk0tUXFnU19CaTR6UVJ4T1c3ZFA4VWJ3cFRnZ9IBZkFVX3lxTFBqMjNzcmpMekNLelVCXzBLWGdZQ1o3a1RtWUkxTDI0a056eV9xa1F5OXU2WU9ldmdyclV6V3RBMEN4RU1IOXYzc0QtVk0tUXFnU19CaTR6UVJ4T1c3ZFA4VWJ3cFRnZw?oc=5",
       "source": "토큰포스트",
-      "time": "3시간 전",
+      "time": "11시간 전",
       "timestamp": 1795945540.0
+    },
+    {
+      "title": "바이낸스 허이 “호가 두텁고 장기 가치 있는 종목 상장 선호”",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxSjY4REdCWHZHY09IcHRnWXNxenJucHhUM0JhQnF0eWdvOHRwNDhwcEZTOHVRT0pGSTFwUWhuS1ZDOXNKQmQxbG5Tek0?oc=5",
+      "source": "이코노미블록",
+      "time": "11시간 전",
+      "timestamp": 1795945080.0
     },
     {
       "title": "금 반등·아시아 증시 랠리에 자산군 간 디커플링 확대…투자자, 연준·OPEC+ 결정 주목",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPanFYRUJUd2FtT0RaSUxGTmN5RmJhQ2h2NkRoWXFzVEJkbGh5bGZUN2cteTZEaGtHUmJLSlh5TUlZQ3dzcGxrRkhRZUxRMjFFSE8xa1d4MzBiamdzRWR1dC1jSG1ENGNXUTFXeWRTeXhuWW93bEtSMjBHMWI0YWc1MW1BS21Xdzg2XzNZR1EtZW9ZTzF0ZHlWUE0xcDdUSFF5VlhvTTRzX2t1THlXZXMyeDAwOTlaTnBaWW5mbkxjc0plZm1HQkpUVVF3OUZsenFZallkV0VxajlEOVhKakt4RXp3ZzE0bkJBRXc?oc=5",
       "source": "VT Markets",
-      "time": "3시간 전",
+      "time": "11시간 전",
       "timestamp": 1795944648.0
     },
     {
       "title": "달러 강세 재개에 금값 보합…연준 매파 기조에 주요 이동평균선 하회",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbUpwalBJZmVFZDdRdWZRdllma21RXzA3ampMVHdfYUtHNkRsNENjTWwxdXRNcEVfNDBBc0FUdGRMMTNPdkppN1FzUk1LZzZOVFBKQllkaUwxNFhrSGFnOFV1V1dGMzBKWmZISGp6NldCQkdKYWFXNWwybDdGV1hwbk9NMjM0aUVuRDlEbml0R2l4RHQyaEpVSWQxNmJVMnoybHRiMl8tNHZIc2hYUmRGQldlWU15c3lFajZWZFRFSFJwVThaTEdqNTR5WFc1RlJ1VjQ1WE5LYWJLUQ?oc=5",
       "source": "VT Markets",
-      "time": "3시간 전",
+      "time": "11시간 전",
       "timestamp": 1795944644.0
     },
     {
       "title": "AI 투자 지출 전망이 원자재 수요를 뒷받침하는 가운데 금속 반등에 호주달러 강세",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT3BwU2FaUnhkMGx4ZW5LQ2ZRWlFxTmxXbVFLNkltOXc1dV9QRzlscnFJcjQ2M2NwaTJqaU5nb0hkUEtfQUJna1JEaVRaZ2g5emhxb1dwZWxhckxhYzBNTkJ3UXF1cGZaa2ptTDg5YXY0WjV5U2hDUVBJNEdoRDBGYVU3U1ZHMGkzd3NPQVNCZ0plUjhWemhNckNfWlF2ZzRMcnBicFMwWWxUSlJRSUNvRkRmQlJxeEpITnhXcVFiSFY1ZG1hUkVkOTNyNVJVLXM2UmJvYm1UdFA4TmJfYmc?oc=5",
       "source": "VT Markets",
-      "time": "3시간 전",
+      "time": "11시간 전",
       "timestamp": 1795944644.0
     },
     {
       "title": "오늘 11월 29일 세계 금 가격: 전문가, 다음 주 예상치 못한 추세 예측",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORWsyOFZ6MFZ0NmJUekNXUFpHcDB2cVBPZEp5QmxEU1Zpam5rdjZKdV84d09WanNmLUhTTmdhZWNUMklGQjN4UGdiRmNUWVBCRjJ0blU2SVk1U3l6Nk94NGI3REctS2VQV3JhaHlTTnZER3FSQllwUWl0RVY2VzJWSzJzcVdreXo5OVNxblVvRGxDNVNyVjYwc3FMN3lXdHZuTHd4Ny1iWmJfOHFuQm9OTmF4ejd0ckRH?oc=5",
       "source": "Laodong.vn",
-      "time": "3시간 전",
+      "time": "11시간 전",
       "timestamp": 1795944289.0
     },
     {
-      "title": "응에안, 기업에서 노동조합 조직 개발 운동",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZW9YQ1FXXzYxZmhHUEJHdlZzY0ktVHpTTEtaQTFCWUMtUy1HM3ZRMm9QVTVwQWpJd2V0eDd3dy1tRXdDWDE5SHJfbjQwLWEzT3RULW5IVndhTi10MHdYMHRiQW1VM3lsMzlGVXVGMXc4YXdBZXY3aFhXTmtHWVg2TnF1bUtkdVZmaFUycWVtLUhPblVZSGFGWXc2UW52UTRQLXNPNk83WFJ4QQ?oc=5",
-      "source": "Laodong.vn",
-      "time": "4시간 전",
-      "timestamp": 1795940614.0
-    },
-    {
-      "title": "크리스마스 선물 시장에 독특한 풍선 꽃 디자인 등장",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM0V1SnIzekoxNnlPRTNYOVlES2ZOVUEzSXdEN2tZR2pDTlg5THJmckhReEl3MlB2ckVtTmJMY2ExeDlzSk1ZV1JNWEdoQlVfaEpweXRiWDVJWG9SdG1EN01HeVVBVy1mUGxDN1QwTTF6UlNXUXJ3WDZzbmxDUnpNck9jem5mWFBIYU1LdWl5RTUyblJCbkpsTGsxTnZkM2FyN1Y3S285cHBCZw?oc=5",
-      "source": "Laodong.vn",
-      "time": "4시간 전",
-      "timestamp": 1795939748.0
-    },
-    {
       "title": "금 가격 오늘 3,653달러: 11월 6% 손실, 금요일 고용보고서",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcDNKU3gtSXBDOE5kQzFkVHFnXzJRTUNDUkRDajRUNlBkUE1BYnpfcDNUb09leTJyTnlOdnFxU1l2a0Fhdy1teWlCRWlDMVF1a1dUczVWdkZLZUgxQU51TVk5Wkt2NVlxUy0tR3JBVEVsQlVYWE5ZTEJ5ZlAtNHNTT3VaRmk5QQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY2NnS01BNzNnQmw2RWlSTE5vUmRRQmtuZTExU1pxaXRTT3czdG9wdkZMT1NNSnBmd0dwOWs5WUlkTjRoM3dCQU56VE5oMHVsTm9NTkowcEZGblRna0ZXeHB4TXFyVERaUmREd3dKVjh0NWlyR0hVSG11blFIcTluVXk2dzhMcW5hVlE?oc=5",
       "source": "FinanceFeeds",
-      "time": "4시간 전",
+      "time": "12시간 전",
       "timestamp": 1795939278.0
     },
     {
-      "title": "오늘 11월 29일 농산물: 주간 급락 후 커피 가격 급등",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWGhTWWpuUHFYb2lESUk1dUotNlRIVmxwRXowSVNqMWZNSjJKZmUwZFltazZ6N2dRM2tvNXR1aTdRTk9zeUY1OTZQSUhsV0cyOXJ6amdvanA1b1h4Ulctb0ZZU0ctMUJkU2dybnUtQlBSMEM0R0kxWVp2dWR1RWhDUzMwTy16ZTNoM19BMGVnOFVyekZzTzBOU2xMblhRTE15TEFkWGJQMEJGT0lObHc?oc=5",
-      "source": "Laodong.vn",
-      "time": "5시간 전",
-      "timestamp": 1795938326.0
+      "title": "코스피 폭등 이후 외국인 대규모 매수세와 시장 전망 분석",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVHVVd1A4dmM1RTlZNWNhdVRkXy1PMUt1VlU2bEh6SFl2M3JfS3dVUlNKeTFIbVZSVlJEQWVUZDFRWnpNa2pWSTJYa2tMZmxyNlhZTHpPZ0NiTWd2U21XNzJ3VVpYTjd0YWFHVzRCM2prdUJ1dDBzOFlkSXZ0ejkzb2t2WTFRdUk?oc=5",
+      "source": "블로그차트",
+      "time": "13시간 전",
+      "timestamp": 1795938415.0
     },
     {
       "title": "[뉴욕환시-주간] '160엔' 경계 속 美 고용 발표…BOJ·RBA 총재도 주목",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfeDJ4ci1ITjRBcEdhX29YOVNHZFJwQmVaSXh3Mnp3dUJTX2QtWGFYdDVlMkZkT21DaXphRDYwYUhMRE9FWUtrQXVjV0JmSUJBZURHS2VSRXBOQ2N3LWJLU1Yxd1hCQUgwYzVZYnM4Rzg?oc=5",
       "source": "연합인포맥스",
-      "time": "5시간 전",
+      "time": "13시간 전",
       "timestamp": 1795935793.0
+    },
+    {
+      "title": "[서학개미 레이더] OPEC+ 쿼터 담판에 리야드 미사일…월요일 유가 뇌관",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmcnh4aXBVaUV6eTNIeWphVFJkbDVpUkVQbjBPdnM0T19Td05aLWhmSWVmOHFmUlp5V18tZWx5UVZzV1NCRmxBTDVR?oc=5",
+      "source": "코인리더스",
+      "time": "14시간 전",
+      "timestamp": 1795933021.0
     },
     {
       "title": "오늘(11월 29일) 미국 달러 환율: 미국 달러는 은행과 암시장 모두에서 안정세를 유지하고 있는데, 지금 미국 달러를 사야 할까요?",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1paMmdqMWg5R25FZ2I5S3lsemlQWHMxWC1vRHBIZkFlclVCZE56MENyc1VyUVMyaVEtdGoxLTFlSXJoUXBEeU9kcnBiVFlUZlVoaWk4MEtIYXUxTThybTFGNTdsb2hGTFhlVVh4RFZkQlhRTFZ1RlRyZHlaY1FhN0dUbHRsS1BzQ2tRZ01zNEoyZFV3T3JvdW9nWXkzdjFaVzVNcDdxSXBSTEQzZUdTejU1QzA5S3c?oc=5",
       "source": "Vietnam.vn",
-      "time": "6시간 전",
+      "time": "14시간 전",
       "timestamp": 1795932226.0
+    },
+    {
+      "title": "비트코인(BTC), 나스닥 6% 뛰어도 외면받았다",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1aY2FjX1JLNllnbXRWeVJYWjF3Z2ZNVW1adGF4Tk1USVZiekZmVG5CT2dJMEVCbURjaGdXSzQ0S05ubm1hQWF2YllR?oc=5",
+      "source": "코인리더스",
+      "time": "14시간 전",
+      "timestamp": 1795932202.0
+    },
+    {
+      "title": "“크립토닷컴, 2022년 12월 이후 준비금 증명 공개 안 해” 갤럭시 리서치",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBRYk1iVzB4dWR2RWJtbmlZUVIwY2IyZG0zc1VUX0xoYTBUczhhd3EwalgzUUwzVWRLVm8yZ3Zaa2xzSGxBNGZ0UUVPZDQ?oc=5",
+      "source": "이코노미블록",
+      "time": "15시간 전",
+      "timestamp": 1795930920.0
+    },
+    {
+      "title": "스테이블코인 시가총액 약 2786억3000만달러로 연중 최저",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOWlFMbG1QbGZ4bWMwMmk0dHFoUWh1QkdqQnpXdFVkUjUydUdIdFBtUEY3WnBFelVNc3hWTnlWXzlBOTZHVlNQRVZPTUo?oc=5",
+      "source": "이코노미블록",
+      "time": "15시간 전",
+      "timestamp": 1795930560.0
+    },
+    {
+      "title": "바이낸스, 홍콩 주식 토큰 거래 도입한다",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01bVNuYTF2bmZJck51MV9BZ1RVZm00bVlVU2dnM1ppYW5BRE1TajdZUE4zN05URlZEaFRKYmdwWVFzbTR0YXVfTmE2VFM?oc=5",
+      "source": "이코노미블록",
+      "time": "15시간 전",
+      "timestamp": 1795929360.0
     },
     {
       "title": "원유 공급과잉 예고…OPEC+ 깊어지는 고민",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Hbm5oRGtmTFNDMXNKaWZzeVViR3pJMC1qTC1ObWM3T09rUGJTVnN6cE5XaWlTTW9YdFpZczhRT2xfRjNqVC1LTWNYMU4zT1puWWpTVUdqdGxVZw?oc=5",
       "source": "브릿지경제",
-      "time": "7시간 전",
+      "time": "15시간 전",
       "timestamp": 1795929360.0
     },
     {
       "title": "다음 주 금 가격: 변동성이 컸던 한 주 후 전문가들은 어떻게 전망하는가?",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR2s3T1lJdzhraXNfZERPdTNnNEdzak9NSTlXbFBEWFRMMzFCTXlCVU03anFOVTBNanVOQkhMLTdvRFUzeWQ5WHUzUkZhYlgwNTRiUmp2RjQ0R1VwN2hfa0tvVmRWTVFRNU9rMktFcjF4emgxTlo3VTdWZnhRVFBfaXdyZnZSaGx1UG1LWUF4SGgzLTRMMFE?oc=5",
       "source": "Vietnam.vn",
-      "time": "7시간 전",
+      "time": "15시간 전",
       "timestamp": 1795929217.0
     },
     {
       "title": "국제 금 가격이 최저치를 기록한 후 3.4% 상승했으며, SJC 금 선물 가격은 지난주 100만 VND 올랐습니다.",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2s3cXZLX0pGeDJBTkE1N0NYQjhOX25YZXR3Wk1SNjM5UDhMUDRtUUZMbG1XM3dfWGliRHo1U1BMMGNrZWN6NmVLajNBcC14dEplUHdITWRfTGduSFdtNTM0OEo3Y005alYyY3p0QlBBd01fTlBOWTA1VWtlQVEzUGNDZ1d6MjlwV25CTDlyZHRzcFEtRlp1dlZfTC1fWE0?oc=5",
       "source": "Vietnam.vn",
-      "time": "7시간 전",
+      "time": "15시간 전",
       "timestamp": 1795929059.0
     },
     {
       "title": "금 가격, 1주일 만에 350만 동/량 상승, 많은 사람들이 이익 실현을 위해 서둘러 판매",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQekJjcnBfSnRZRllqXzhJLWtneDF2WWhNN24xTkJaRXJDY05EcjhIWVlpclJSQzZkNmxkVmpZajBFY0xRR1BKWW42RFFGb2VNRF83WjgtWEVhSnV0WGNzejJZY28xWllxTU5yT2tRcFItczR1R01vVTMza0FBWXBvVkVfTGFZLWl5T2NJYzVMXzVZUlp3Z3V5TDRONnQ1Y2JCeDJsTFoteHFucW0tZy1sSWJqNmlsQ09mVUlBRnpLcHZSbTZhczVZbw?oc=5",
       "source": "Laodong.vn",
-      "time": "7시간 전",
+      "time": "16시간 전",
       "timestamp": 1795927645.0
     },
     {
       "title": "[채권-주간] 매파적 금통위 후 적정금리 찾기…커브 플랫 전망 |",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwejI4eEZ3N0xjYjg2TF9mLThiRUo2dWdKYjhpTGNmZVI5eFFSNDBDRmQ3ODVSLTB6aGtkLUV2VUFXMGdDY2l5dWt6amV4NXBIbUFSamNtNjRJbk9hQkc1OC1ZWWZyTEEwTGpNQkExWVp3Tklz?oc=5",
       "source": "연합인포맥스",
-      "time": "8시간 전",
+      "time": "16시간 전",
       "timestamp": 1795925194.0
     },
     {
       "title": "美 연준 12월 추가 인상설 확산···원·달러 환율 다시 초긴장",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaMmVGZTR3LWVDZ2Iwa2JyWFgzT2JQeENuOHV4WWlDQTFld2pSTXBLY1lTQ2VhNWtjZ09rakd2Rzg1NmF4cHJsTE5QVWcyeDFuRVhCUlY1MF9sRk03aFRkV0RqeXlGWDlRUVE?oc=5",
       "source": "뉴스웨이",
-      "time": "9시간 전",
+      "time": "17시간 전",
       "timestamp": 1795923148.0
     },
     {
       "title": "오늘(11월 29일) 금 가격: 일주일간의 급등세 끝에 SJC 금 선물 가격이 250만 VND 상승했습니다.",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMVM5SHdiT1gxTWF2RVo4ODcwSzhCcUhZT0NHQld3c0lLaGRKc2ZTOG9hVmRhTWNZNWVrbzZpb1FHMkVtQ1paQUlHSTFvVURvSzFpV3hSQkxuRGlpZnJ6VE1fQnFUX25lR2RDVHlWbk10RzlmWHdHOElrYTE2ZUVORFFCWW9KWGx5WVE3V2hZbkY3RUZRX1E?oc=5",
       "source": "Vietnam.vn",
-      "time": "10시간 전",
+      "time": "18시간 전",
       "timestamp": 1795920275.0
     },
     {
       "title": "2026년 11월 29일 오전 9시 12분 업데이트: 금 가격은 안정세를 유지하고 있으며, SJC는 온스당 1억 3100만~1억 3600만 VND를 유지하고 있습니다.",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbzBKbV9ZVlpQa2dCMUFsZXZicU9PMTBIWFBUc01WSm1XV1pvNWxkTDdYZ2g0VVkzbFdocG1ONGgwNUx1MmlvbnhuZVlJMnBQV2hwaF95Ri1vWnRRMTEzS2Q5cmJYOThoUk5OVkVjME9XOGdrMnVHXzFMZDhQQThyN3pOTEE3MG80UXFXYlphVFJFUG91dVdrbDJpeHN6RXY4b0dpZldydGFpRGxIaUdGOTNBbWc2UjA?oc=5",
       "source": "Vietnam.vn",
-      "time": "10시간 전",
+      "time": "19시간 전",
       "timestamp": 1795917600.0
+    },
+    {
+      "title": "피터 시프 \"비트코인·이더리움, 팔 이유는 많아\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5QU9MLXlQSk9pbFZqTUFFbFRVR2RBVUNicndvS2VtWE5EaXBSNVc0T19KcGZHaHZSZDZyNTdKN3o1R3B5eUpTZVJQNjhGSUdi?oc=5",
+      "source": "블루밍비트",
+      "time": "19시간 전",
+      "timestamp": 1795917078.0
     },
     {
       "title": "2026년 11월 29일 오늘의 미국 달러 환율: 미국 달러는 3주 연속 상승했습니다.",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRmJGWFRtZDRJUXpodFBQSm1oS2VIUmJ2cU80SkhJOW45Nnk4aFpmRENkT3lRcldzMlJpOWZseW9aVm9zbHFPRHdiaFVLbFJJd0ZOSmt4SGpXYWFycTdDQkdJOExRYmpYSzJSODItdVVvWW9uWHlFYkw4aGtPQ1FlV3VYeUlTQzVheWdaV09OTGx3ZF9EMEE?oc=5",
       "source": "Vietnam.vn",
-      "time": "10시간 전",
+      "time": "19시간 전",
       "timestamp": 1795917047.0
     },
     {
       "title": "오늘(11월 29일) 미국 달러 환율: 미국 달러는 강세를 유지하고 있습니다.",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb25WUEs2MWtjUkJPbGxoeHdrUTRoQmUyT3JrVG1CbVRmVC1ObWxRMTUyUXJCWUtsSHVrb2ZYTS04ZjhJOFEzTlMxUl9jaHVmb0VINFJhWm9KODRjMG5DdHVFNjcyVS01VXdxdmhvelBJc0lWUmstWUhKV1VtUUVmczBER2c2S0NSVjNqUF9B?oc=5",
       "source": "Vietnam.vn",
-      "time": "11시간 전",
+      "time": "19시간 전",
       "timestamp": 1795916085.0
     },
     {
       "title": "오늘(11월 29일) 유가: 브렌트유가 배럴당 95달러를 돌파하며 OPEC+의 결정 발표를 기다리고 있습니다.",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNzQwaUxFdkxZVWNMbTFVck5faDNyVGtYMXFtMjdUUVJoTWN5dHZRczZ4M0RscVFKbDVBWVRXZ3RUSzJYUnJSTFN6S3RvT2E3cElzMkQ5aXhUcE9PSm02WTRKNWFlWHRHLUVsaXVmdV8tcjVWSk5Ral8xN3YyOGh4T2k3d01uekZxdjNubzdkdGZmMjRNQTdJdTN3?oc=5",
       "source": "Vietnam.vn",
-      "time": "11시간 전",
+      "time": "19시간 전",
       "timestamp": 1795914162.0
     },
     {
       "title": "“금값 바닥은 금리 정점에”…유동성 회복이 반등 열쇠",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oQldBT3BnRjNtUW9JUmdCZThBY1pDdkdKU2hyLWtPUUN1M3UxN2sxcWREaE9MN3Z5QzlvNnN6OVByLXh3SzlXUkFfMHJIc1lJcS00LU45MEx1WHdaNnZBYTFMaFhLOFk0VXR3SzZFWdIBb0FVX3lxTE1oQldBT3BnRjNtUW9JUmdCZThBY1pDdkdKU2hyLWtPUUN1M3UxN2sxcWREaE9MN3Z5QzlvNnN6OVByLXh3SzlXUkFfMHJIc1lJcS00LU45MEx1WHdaNnZBYTFMaFhLOFk0VXR3SzZFWQ?oc=5",
       "source": "투데이신문",
-      "time": "11시간 전",
+      "time": "19시간 전",
       "timestamp": 1795914085.0
     },
     {
       "title": "오늘(11월 29일) 금 가격: SJC, DOJI, PNJ는 일주일간의 큰 변동 끝에 변동 없이 유지되었습니다.",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmtWdnZ4enI0eWFIdUk4RFU2Wkoxb2VFcG5OTXVVWHoxeHlXOGNGYXZDQVZYVW5uOHlydFVWUVFEQ3FNYTNfcURoZWhDTTh5QnlXdHpsUU9nbHdRMTE2UjRhYXkzVnA5VVRrYzItYnpVQjg4b1ZBOGFoMnRlYWRHSzlESkJ6dWs1VkpoWnJwdTNIcnRIYlQ1ZmFn?oc=5",
       "source": "Vietnam.vn",
-      "time": "11시간 전",
+      "time": "20시간 전",
       "timestamp": 1795913800.0
     },
     {
       "title": "비트코인 폭락장에서 벌어진 반전…고래들은 오히려 매수 버튼 눌렀다",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0bzVnc0hJZzBoaWJlcmpWMUdzNEV6R2pXN1JQTjV3a3hHWnIzbk1hM1dTc0R2eWNaQ3o1RGUwSzNURVlLME5TeUs2QjVqU0xEaWRpY0g4YUxPbUtFRC01dkR2RmJTUnI1cU03WDN6d0gyZlHSAXdBVV95cUxPLS02bThCbEpydE9FYlZHTGZJc2toRXhyQmkzcGZlWnZnbkgtR09VRTV0cU5tNE9fOGdWbnpPRkhTa1lMZlZzeF9oRG1mMnM1NDZKLV9yQ1RJVm9VdXkyQ1NwX29CYnR1aXd4Rk04b18wc01oQ0hFbw?oc=5",
       "source": "핀포인트뉴스",
-      "time": "12시간 전",
+      "time": "20시간 전",
       "timestamp": 1795913171.0
+    },
+    {
+      "title": "월드리버티파이낸셜 \"이더리움 일부 매도해 부채 상환\"",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zLWhRLXdCWS1MTFRaUkVHYi03Tko0dnpfbXdkRmMzQXkzQ1Q5dzl0VnQtVEw4bkxaTmtOTTY0MDVvVjBROEFJdEZFZXh0cVUw?oc=5",
+      "source": "이코노미블록",
+      "time": "20시간 전",
+      "timestamp": 1795912080.0
     },
     {
       "title": "[오늘의 금값시세] 2026년 11월 29일 g당 157,350.0원·1돈 590,062원…국제 금 상승",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PRnZFWFBKaFdtY2FnSktiTjdCZE9SMzRZZFMxcVpTdTNuMFpRY1d4RTRhYWdXZEpKU0FVMGQweG1zNjltdUlXSTNzeWFpaUF3emJ1YWdUY0xBVVMyMUotVGRHZU1jYkVDcnhXa29n?oc=5",
       "source": "민심뉴스",
-      "time": "12시간 전",
+      "time": "21시간 전",
       "timestamp": 1795910443.0
     },
     {
-      "title": "【공식】【9월】이벤트 특집 2026 | 무민 밸리 파크 · metsä 빌리지 | metsa (metsä)",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oUzNoaGlmOEktRm1pLUlMVkNlSnF5dVlPR0lJUVpTVnptd0ppMC1RNWtmWG93ZEJkOUQyN1l0azY0RzRSY2JmSjR5Ymp6MWxUOEx6TTN6OGg2OXpNS251Z3hn?oc=5",
-      "source": "ムーミンバレーパーク",
-      "time": "16시간 전",
-      "timestamp": 1795897575.0
-    },
-    {
-      "title": "국제금값 15개월 저점서 반등…긴축 우려는 여전",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS2xGdllyMTVVTHZQRE1DcnBpR3ZIWUpFZ3M2dHhmMXkwQ3QzNnBMWGdWbkpTT1FET2hFdjBkUFlNTVFPY01YaE9xRGt1SkJRcDRHU1ZlR3ltLThWT3oxbldIM00xTmVsVWpQZFphLUVacUpHcGxfb3VuN0FMWkt4Mw?oc=5",
-      "source": "글로벌이코노믹",
-      "time": "19시간 전",
-      "timestamp": 1795885200.0
-    },
-    {
-      "title": "앤트로픽 연동 상품, 월요일 시초가 상승폭 절반 반영",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByQmY4SURNWVdiMW9mb2QwekpqVmh2RE53eFdZQ1pxZWprdGRhcnZGOVBJc0RzTkR5c19oS3FiT2JpOEQ0WjFzc2diVHN1eDB6QkZzejBqV3NPTGRRUGd3ZzExQ2ZnUdIBZkFVX3lxTFByQmY4SURNWVdiMW9mb2QwekpqVmh2RE53eFdZQ1pxZWprdGRhcnZGOVBJc0RzTkR5c19oS3FiT2JpOEQ0WjFzc2diVHN1eDB6QkZzejBqV3NPTGRRUGd3ZzExQ2ZnUQ?oc=5",
-      "source": "토큰포스트",
+      "title": "나스닥 5.5% 폭락…블루 쓰나미 후폭풍, AI 공포 덮쳤다 > 시애틀 뉴스/핫이슈",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB1b2g2TGU0SE1pSjE4X2JQV1FiZVR2NkhKb09yRUZ2aExUel8zT3JmellRZzNDTXdEQVlLenMtQ1NuczlfM2xmaWln?oc=5",
+      "source": "SeattleN",
       "time": "22시간 전",
-      "timestamp": 1795876879.0
-    },
-    {
-      "title": "11월 28일 금 가격: 세계 금 가격이 2주 연속 하락 후 첫 주간 상승세를 기록했으며, 국내 금 가격도 급등했습니다.",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcFJjN1hVZlg0WTBvU3VnUUZvV0JiMG1QdE55cERNbmZMczVXR1ViNUZJN2tMUWNldHJFR0pjWmpaT1ZPRVVZN2FhRGlLYjhlTUp5Z3BXR292dVJjbUVnZ0hvYUQ0cG9Fa3h5Yi0xQmd6Nl93NlNKQWJBeWt0bXNXSzh3cEQtYjJtbXA4Y1dhVzlHSDF1eHhrR1F6em1oMWFtbnktbG1hc2w3VC1TR29jVGk2dG9LWmNuSEtpeGpCVW53QVBmYkpuMHdlMTNqQ28?oc=5",
-      "source": "Vietnam.vn",
-      "time": "22시간 전",
-      "timestamp": 1795874683.0
-    },
-    {
-      "title": "물가 불안에도 금값 하락…ACE KRX금현물 석 달 새 27% 빠져",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tUjVVMG9oRnNkVmh4bFdmNHBDUUVrZWVUYjVNNlNsQ1ZhRldiN29DTDc5TlJDc1IyYm5icnVwM2JMa0lTbE9JOFJyOGxlQkphb1hwQ3lwMTlobHAtM2lUX2tnbw?oc=5",
-      "source": "쿠키뉴스",
-      "time": "22시간 전",
-      "timestamp": 1795874663.0
+      "timestamp": 1795906100.0
     }
   ],
-  "total_count": 33
+  "total_count": 41
 }
