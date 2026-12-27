@@ -1,224 +1,252 @@
 {
-  "updated_at": "2026-12-28T04:27:19.010411+09:00",
-  "update_time_kr": "2026-12-28 04:27",
+  "updated_at": "2026-12-28T08:12:26.581694+09:00",
+  "update_time_kr": "2026-12-28 08:12",
   "all_news": [
     {
-      "title": "비트코인 4% 담았더니 주식 및 채권 포트폴리오 수익률 5.4% 상승",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yeHROXzRid3ZvUHFiSEl4d3VDUy01c2ppZ0JQVXVLYTMwNVNZc1pkVnhfTFo1SVIzYU9IYlBVQzVZaEdsTl9QYVNDVlAtX202NGhDWA?oc=5",
-      "source": "디시인사이드",
+      "title": "[1228개장체크] 美·中 무역 휴전 6개월 연장 및 산타 랠리 기대감",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sdXF6RTdKNlZzb3hlYnRUSHlGZUZSRHgzdFYyd1NRQ0YxNUxsM2d6RnNPeUFqZnJZTVNJY3pzUUpnbzNWYUVKU3NyZEUtcS1zSUg0ekZqV01kYjlzMzhmSWs1bWwzRDdWV25QOEtMTEg1SXpyT1E?oc=5",
+      "source": "인포스탁데일리",
+      "time": "6분 전",
+      "timestamp": 1798412748.0
+    },
+    {
+      "title": "[달러-원 POLL] 강달러 버티는 원화…1월 저점 1,307원·고점 1,361원",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RZWNjMkFnZUkyNFRpRFV5WUhpZW9VQzlCNmFaZGNpTnl2ZW44b2ZoVURMUUlKN2ptalFhT2JoRWxMVzBLNTZ3akxlOUdXTnVHT1U4UW96QVZwUVdwQ1hTSjd4TDZ3UjVZQnJZVVpCOGtoUQ?oc=5",
+      "source": "KB Think",
+      "time": "12분 전",
+      "timestamp": 1798412403.0
+    },
+    {
+      "title": "[채권금리 POLL] \"최근 금리 낙폭 과도해\"…반등 내다본 전문가들",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoZThNU1dvOXhLQ2tRM1hlbGNvNjF5MzhHSndCM0lPQWFoTzZqTmI2SW45c1dJWW1scXlhQ00xWDlqTExsTGJYMU5sRklBcEVzNHlTYUZ0VXJRd1ZvaGhqeGw1TWlEd0ZqZDNVVHJ1TTNQdw?oc=5",
+      "source": "KB Think",
+      "time": "12분 전",
+      "timestamp": 1798412401.0
+    },
+    {
+      "title": "아연·니켈·주석까지 일제히 상승…고려아연·영풍·풍산에 '쏠리는 눈'",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yb1hHOFZzT1huNzdkVjJxS3Y2azBzb2RocmktTU05cjZTNVNvX3NOeU1MVlVGYzV4UjRfQ3VkeVp5YjVSeEotU1Y1R1MxR1ZWb0dUcndXVVBiTW1NUjc4QkV4OGdLVy1uTnYtdlIxQlhwbXfSAXdBVV95cUxQVVZMdXBFNUdiUUdObzVWWVRra2l6OENMUDFwby0wcC1qLXBNcVR3TEgxMTRhcXRZa0JJdU8zcjNFZlA0UHNLdGp5VE1aMzlzRFA3a1lxNEFMMUNWWHJfbm9Xak80VHBONkY5VFAyNndRaUh0cDh4UQ?oc=5",
+      "source": "핀포인트뉴스",
+      "time": "22분 전",
+      "timestamp": 1798411798.0
+    },
+    {
+      "title": "국제 곡물값 내리고 축산물값 오르고…사료·식품주 투자전략 달라진다",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wb2FOOW4xY0FWYnl2dmZUVUZMX09CSW5rcGROeUF6Y2lEeGJDejhSYXlrbW15TWdsN3AxV3ZDYVBFcVZRQ1hnZ29BYlRKdEJ4c0VJY2RneExzUHJmRzdWUC1XR0NBOW9DV1dnSTJ2VEdzaWvSAXdBVV95cUxNb2QwUUhJTlBwdnM1WWFqbENHNVVJWGNEZ29MSC1vckl0ekVRSTloWDg4OGxjM1A1S2M3T3NoeGhUM0RubS1RY3U5bDNQRmxnbENjYjJPUDktT2FTLVh5X2VISXpzMnlIX3JnS0k4Yi13aXFuVHR5VQ?oc=5",
+      "source": "핀포인트뉴스",
+      "time": "28분 전",
+      "timestamp": 1798411425.0
+    },
+    {
+      "title": "[투자 체크포인트] 트럼프, 반도체 수출통제법 오락가락...31일 FOMC 의사록·배당락 주목",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xb21tdVJCS3U0Y0JQeWVYM2s4WnpCV1hKcTRiaUZ5clRMRFotaWFPR3pEZEtQNDBxc3pNUGpiRFBRSEZIT250aURZRGNES2V6bC12YlBIYUI1VFlIWk4wTEVMamVwVHNyUFE0UjV0TEh0UFBt?oc=5",
+      "source": "파이낸셜포스트",
+      "time": "1시간 전",
+      "timestamp": 1798409367.0
+    },
+    {
+      "title": "[오늘 증시 전망] '서명' 번복되나…백악관 '대만 공격 불가피' 경고에 5,200선 시험대",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jRlhJNzZ4ZmdpWTY4NzhDcFBvQjN4LWhhOXdVb1ZsWFFIUjBaLWZ3YnVUNEFzYzMxZHFFM3VuU1dTd0QwMTlhbjA5MW1wNEVQN3FyMEZyU2pWbWRLVW1pSE9wZ0VRdklVdFNESmRFaw?oc=5",
+      "source": "톱뉴스",
+      "time": "1시간 전",
+      "timestamp": 1798408698.0
+    },
+    {
+      "title": "오늘(12월 28일) 금 가격: 금은 연말 시험대에 오릅니다.",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX21CWDI1NnJhUGpIVkJlTU1kQUlJUnRNQk1FSVYzTHpHdDBTbjhFVlZ1b096MFNsTUpadERoTEhRNTJQMEhBclZKYW44VUFjbVNjYkJMU3RkNTdfZnpLMjhJMUFJSXYxYVVBYnhmbmZ5NEhxZ0tlNUFwd3JNOFR0UE9EUjhjQzA5?oc=5",
+      "source": "Vietnam.vn",
+      "time": "1시간 전",
+      "timestamp": 1798407922.0
+    },
+    {
+      "title": "“금 사모으라던 부모님, 말수 줄었습니다”…연초대비 24% 녹았다",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XaHBpMmNsMGNhZE5aSXYyTkZ1WmtzaWJDMWpnZnBland2dEtZajI3VlZKUUplWmNnQWtPSVZvZmtOV2h5LWlPb2FtTDlHV1pmaEE?oc=5",
+      "source": "매일경제",
       "time": "2시간 전",
-      "timestamp": 1798391371.0
+      "timestamp": 1798405799.0
+    },
+    {
+      "title": "연말 휴가로 거래 한산…FOMC 의사록 발표 속 산타 랠리 이어지나[이번주 美 증시는]",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZlZzZjVPZTJnS1pYbmxqRkZMMzFWeWRHdXlrSlNQQ1F3QWpwZU9QV1VVcTNSMlQ2WEtqVjJ6TTZPZnFNbmp4aXJkR2ZaeEFoX1o0b3kzUENjQ1FKbmZPVE5XaGx0eThP0gFuQVVfeXFMUFEza3RWV1hLc3pTOElXNnRyNWxNWElkUXpjX3ZNa0Q1aGFMX3g3T3JTTVg5U0RMUjdyOHZ6SHZGTXFNYlhwSU95bXFYeVlkVmM5cTlKajhlb2tLWHJISkx0YWNpdkVtcDJ4QWwwUXc?oc=5",
+      "source": "머니투데이",
+      "time": "2시간 전",
+      "timestamp": 1798403700.0
+    },
+    {
+      "title": "[12.28(월) 월요일 장 전망] 연준 의사록·칩법 서명, 연말 얇은 장 흔들 변수",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mLWdpODdQSDRQd01tMnhmclJhYzIzV0lpbkNVbE4zY19YbXhFSmIxUkNyRXdDT3oyUy1KdmpONzI0N0JoVDRZMnQwVWlkMVg2UTkwVTdkTjdyTEQ5ZDdqSnpNWWFaRnZhV0w4OHBiMkRqZGl0Z0FwUQ?oc=5",
+      "source": "주달",
+      "time": "3시간 전",
+      "timestamp": 1798401701.0
+    },
+    {
+      "title": "비트코인 4% 담았더니 주식 및 채권 포트폴리오 수익률 5.4% 상승",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uT3V2OEljSnRTMlEwcWNrWVJQdHZwcmtzZUNUZWdJczBlYmJhWnhIZmE2SlFndzkxYTBNaU04QkNXV3RpU3VxaUZmYlBsV3B2c0lpMEdyRUZtcVE1dl81TzQwUkNSdUR2bjE2WQ?oc=5",
+      "source": "경향게임스",
+      "time": "6시간 전",
+      "timestamp": 1798391370.0
     },
     {
       "title": "2026년 금값이 16% 하락한 이유는? Fed 금리 인상과 강달러",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95azNUbFQyWUp6ejMyOVVEYS16S2NWYmpRaVB6REtwOVBHTnJfdmNMbWZta3ZPalhDVDdCTFZNUEJWT3h4OUNvUUllcHc2VjF4S25vb080TmxQZGlxTVVPTjRYTUc1M3FmblowLU90cUJNUQ?oc=5",
       "source": "FinanceFeeds",
-      "time": "3시간 전",
+      "time": "7시간 전",
       "timestamp": 1798385432.0
     },
     {
       "title": "연말연시, 충장로 19금 성인코미디 연극 ‘수상한 PT샵’ 보러오세요!",
       "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE95Wm93LVBaRXBYQ05BZ0hZRTJRbTZyaWNUWXlTOVpZUG0wNVczMmROc0JpTlM5bTlFcmRmQTZfd0ZMdlk?oc=5",
       "source": "한국공공정책신문",
-      "time": "5시간 전",
+      "time": "9시간 전",
       "timestamp": 1798380451.0
     },
     {
       "title": "하다하다 코인까지 SK하이닉스 주가 괴롭혀…무기한 선물, 현물의 80% 육박 [투자360]",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6VkpnZ2h6bkdQTnh5c2FSZFBVX25YS1oxUFZwYnd1RlE3c0d5Yjl3QVFRdExWNU5Db0dxa0x5RWNTcmRVUWw1c0didVVsZUhaYlhLMVZn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CcGY0b3B6Qk16REd1cWpDd2N6ZXVfb3lfT3FCVm5WWHBsWnZBelM1VVoxMmVMYk9HRTFzZUM1QnlWcTVxRUVheC13UnVFWWxxSUVmVnF2VQ?oc=5",
       "source": "헤럴드경제",
-      "time": "7시간 전",
+      "time": "11시간 전",
       "timestamp": 1798371600.0
     },
     {
       "title": "반도체 급락에 유가도 들썩...비트코인은 6%↑ - 와우넷 오늘장전략",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WQlNrVDRxLVRnMTdlcTBOaEYyNlZaZDZxWm03aDBDbkJNbFlQUkhzOE9HWmxrZFBwYmdkb3A5c3hoeldSSXc3SXdHZk15clBheHhNTmRoUW0xZ2xiM0stZEZQdHBmb2NEaTh6dnpfWWtvR3RST0Zr?oc=5",
       "source": "한국경제TV",
-      "time": "9시간 전",
+      "time": "12시간 전",
       "timestamp": 1798367217.0
-    },
-    {
-      "title": "오늘 노동절로 미국 증시 하루 종일 휴장: 투자자가 알아야 할 사항",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45bU44QUFSUEpJekJpQmpHZ1d1V0Y3RENGTm5veVBlaWVzRGN4OE1Ga04wWVpLT3g2MmdwZHRVTlBHaXZ2dDAzb2dXY0JhNTRMSmtlSzB4dHN4dkZJeEJtSng5QmJHZzBTcXNrbVdnWFQ3dXM?oc=5",
-      "source": "TradingKey",
-      "time": "9시간 전",
-      "timestamp": 1798365440.0
     },
     {
       "title": "[뉴욕증시 브리핑] 다우존스 0.86% 오르며 50,539.15…반도체주는 수출 통제 우려에 약세",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLWl83V2VFY3Bvc0JvS3RmSTU0NlR1bXJlZmV4RUlraElOaWQwOXZDaDl3M0MyRDBPMnppQ1A5bDFwVVlxUjFHRnNLMDVfREk?oc=5",
       "source": "센머니",
-      "time": "10시간 전",
+      "time": "14시간 전",
       "timestamp": 1798360861.0
     },
     {
       "title": "[뉴욕환시-주간] 연말 모드 속 中에 촉각…반도체 보복하면 강달러 관측",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HZTh3YndIYy1vc2VZTGZRbWNqTEFBcDRma3pxX1pfT0dFNHA2Zm0xelJQVnFfVWVZNjVUVzJ0bFdqdFQ5R0hvMEdpbDZnd0Q0enhTTkM4am83em8waWYtVVBPWDFScWo1bTZyeVM2dmk?oc=5",
       "source": "연합인포맥스",
-      "time": "12시간 전",
+      "time": "15시간 전",
       "timestamp": 1798355962.0
     },
     {
       "title": "[주간 금시세] 순금 한 돈 68만6000원…美 금리 인상 우려에 1.01% 하락",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nYjBBdFhiMlhkQkFoaHc0cm1aTzZQUnpvakNJVlNOWldPRWdQUTAzS0I2ODhMczFlR1N1XzB5Umd3M09JMFJyYWZVSGs5YVFDRW1hUEo3TnFpOE5lMnRSUXhjQUJXNl9WczhkVjFJaVbSAXRBVV95cUxPbzlBa1k1UVJPM1VMaGl6OU1VOVQ2U2RhNHlQTTVHOU1mMHh6LXVuYkk2TG9ENzZTZVA1WE80ZGtMYV9xS0pEdEZVelhGdHcyYnBaTjRKMjJNNDRsME9TdnhXeE1fUFlKWS1LSkxyc2tqVThZZQ?oc=5",
       "source": "더페어",
-      "time": "12시간 전",
+      "time": "16시간 전",
       "timestamp": 1798354350.0
     },
     {
       "title": "[뉴욕증시 주간전망] 연준 의사록 31일 새벽 공개…지난주 외국인 1조9,781억원 판 코스피 30일 폐장",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52ank4ZlBHUnJ3Yy1Gakl4bExfZjBfLThnSVZGbG1PVkNndERqeWgzazhGTlMzUjJDNkdyUmU3bFRaWThtTDkwY09pLWU5RV8xdjd2N0NST3g5Y1M0RTMyN2VQd2dLT1VTWTIzYTVZSXTSAXRBVV95cUxOTDNZQXU0TDBzeGdWbFp5VDdtdDJNdlFRaTViRldEeVl2aTY0RnQydk1iVEYyZFNwVEx0RUtxRzJKVjZjZ3VZT1hwcXY4NEI1dmNTT2RFTlZBM2pqZWhQM1ozQXlZUXNwTXN5dXg1ejlsTzF0UQ?oc=5",
       "source": "더페어",
-      "time": "12시간 전",
+      "time": "16시간 전",
       "timestamp": 1798352966.0
     },
     {
       "title": "전쟁·부채·인플레 다 터졌는데 올해 금시세(금값)는 왜 반토막 ?... 금가격 추락의 이유",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XOWtCcnN1OWFMeEZEdEJrU2FoZG9mbUJRQlNMRFBYMjlfWjFHN2tma1pQLWcyMS10ODNVWVFiejE2Tm1SY2xBTFhONXktZFBwUnFIekdR?oc=5",
       "source": "위키트리",
-      "time": "14시간 전",
+      "time": "17시간 전",
       "timestamp": 1798349220.0
     },
     {
-      "title": "엔비디아 5.86% 하락, 다우는 5만 선 회복",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HWVh3dHJtWmZQUTF0TTZNSngzWDJPRmx2UW9sUUktUnlVQU9YZnVodEhaTFRhTzF2U3NWTWR4dFItc1NYWmM5WXA1NXFVaTNFZWc?oc=5",
-      "source": "네이버페이 머니스토리",
-      "time": "14시간 전",
-      "timestamp": 1798349023.0
-    },
-    {
-      "title": "'故김우중 회장 가사도우미' 박미희, 직원들에 순금바·현찰 쐈다",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5USE5EZEFyTWpBLXNZT0hkQTBTU2VGWWJNWVg3bDRnT19LX0NxekF3NElKUnUwdjQyMXVwSGxMbVZhanFHZVM4Q3Q3djVGQTFXem1XRzFBd1FlTV9ZT0VNTy1nUHVxSFlkaGotdFluVURFOHfSAXhBVV95cUxPZFVmdThwTTFwQWdhZHpHcUEzdUd3bzJFeDZyYkJ2cVFzVnZYUmwxUjNFX0x2TTdfQzg3X3k3Y3p1eGJNMVlxY3hpcHhNdTZHSG9zdnJMczhsVXo5ZnM4d19sU191S2hhc2hfQmdPS1dVTjBnRk1yc0U?oc=5",
-      "source": "머니투데이",
-      "time": "14시간 전",
-      "timestamp": 1798347504.0
+      "title": "오늘 노동절로 미국 증시 하루 종일 휴장: 투자자가 알아야 할 사항",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45bU44QUFSUEpJekJpQmpHZ1d1V0Y3RENGTm5veVBlaWVzRGN4OE1Ga04wWVpLT3g2MmdwZHRVTlBHaXZ2dDAzb2dXY0JhNTRMSmtlSzB4dHN4dkZJeEJtSng5QmJHZzBTcXNrbVdnWFQ3dXM?oc=5",
+      "source": "TradingKey",
+      "time": "18시간 전",
+      "timestamp": 1798346878.0
     },
     {
       "title": "[외환-주간] 송구영신(送舊迎新)…14조원 배당과 새 환율의 기준",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfdWpBSkJpWnh0ZldEVFZMcHFxZEtWcnF0blhaOW9nMW1RYUkwOEZXRmM0SkppSmk3ZFJ6V2lDZnJyOXhCdVRFc0UyS09SRExuZU52aUdzUlNmdGZIZTQ1SWRINm1DckxGOTdkRmk3a0Q?oc=5",
       "source": "연합인포맥스",
-      "time": "15시간 전",
+      "time": "19시간 전",
       "timestamp": 1798344001.0
     },
     {
       "title": "최초 1년 예금 시 9.1% 높은 예금 금리",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMnpvZjZPblFDMXFBcDdfVFBqMmthZjRHbi1lVll5dU1HQzFRTXpfTXRXNGRvRzdVTlNhaEdpNDgzSXhxdkQyelB2V2FxZFVyajFIUWNHekdsOEJNVFNyLVRteFRQYXZqUHBkdVRBdHVibVlCdVZZTVhITHAtaXd4QWJlZEkyc2U2VEQxSHF6dmFRX0Z0SHZRUVFZdk0tOHNCOC04?oc=5",
       "source": "Laodong.vn",
-      "time": "15시간 전",
+      "time": "19시간 전",
       "timestamp": 1798343305.0
     },
     {
       "title": "1.1조 달러! 암호화폐 거래소, 월가의 사업을 잠식하기 시작하다",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZVklCN2lBa3VMRDJpQ0g2eUh2U0VzVEk2MmZZNzJpdlBUNDVTd1pfNkUwZDBobVY4clNXZE5vNGVmalVyeG5ONHpUVkUyMTNRWnRFTER3d2l0ZFJvekp5TG8wRWYxSjBYR3Z3b0R4TEw5ZE40V1BmamJHa2NTekE?oc=5",
       "source": "PANews",
-      "time": "16시간 전",
+      "time": "20시간 전",
       "timestamp": 1798340556.0
     },
     {
       "title": "오늘(12월 27일) 금 가격: 향후 3개월 안에 금값이 온스당 4,300달러까지 오를 수 있을까요?",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOVUwUDdEcWVvZ1o1aWZjUkpoWXNhSGY2QW1wbG1ydnQ4a1Y3Rm9FZ3lvN1RiMXNYUWswZFZ1Njc5OENuWENTNXBVd241VXk5cU5Rei1wQlZ2SmZxTlVLV2Zya1g0cDBmU25DUklZN3B5UV9iZGtTRm5wbklaRE1BSE9FOG9qZzBIaGp2ZmJtUURZLUx3RmcyRHE0azNpc3pFWGZvMVE2SzZaOHoxTHc?oc=5",
       "source": "Vietnam.vn",
-      "time": "16시간 전",
+      "time": "20시간 전",
       "timestamp": 1798339049.0
     },
     {
       "title": "원자재 시장 광범위한 매도세 직면: 금 4,000선 아래로 하락, 은 5% 급락, 양대 원유 4% 이상 하락",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYk1PNVVZMlhQVWRVaklsQVZnRkV3dXdob0I2SmRGVV8yWWVZVF9sMWt1cUJ0anF6WC1wemdHOG8ya25zZGs4SUZla0psUUFta1lDc1BJWkZDYUlYcjdGQlJRM0FvanE4MjF4ZlltcnlvdWJ2cFNNRUZUTmZQVHpvM3l3?oc=5",
       "source": "TradingKey",
-      "time": "17시간 전",
+      "time": "21시간 전",
       "timestamp": 1798336500.0
     },
     {
       "title": "[김대호 진단] 2027년 금값 대폭발 ... FT 무서운 베팅 \"4가지 이유\"",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRlNWODhJWW13eWtTSGF0YXF3cDBGRTJYMUdkMGdSQ21Cc1VQUTBYUDlSTzdlbFlvY0dpMFdWWVZMM05aVWt2bDVoWDVoSW1IRWFCYzR5ZDJlc3dMOUQ4am5weDRtNUJ4RGRZcUY3N0UycE94UTN6WnJTNmxBNnpOSWpYaUg?oc=5",
       "source": "글로벌이코노믹",
-      "time": "18시간 전",
+      "time": "22시간 전",
       "timestamp": 1798333533.0
     },
     {
       "title": "'故김우중 회장 가사도우미' 박미희, 500억 매출 육박..순금바·300만원 돈다발 복지 화제(사당귀)",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVHhaSkJwWDBKeFdaczdreWtDbnJYMFAyd2J4YkhBb0FJdzlfRlp4OUREbmtXdnFTdkFQSmNkWExLLXFHMHNxUU1GdG4wNU5sd2I4eDZ0TGd3cXlMUHdIM2wyX0ZBbE5vS2ZQRzQ2b19DazYzYThBcnlYaWhyYmxlR0ZUd2xsN0ZIQXZlYnpIYw?oc=5",
       "source": "조선일보",
-      "time": "18시간 전",
+      "time": "22시간 전",
       "timestamp": 1798331700.0
     },
     {
       "title": "[오늘의 금값시세] 2026년 12월 27일 g당 159,270.0원·1돈 597,262원…국제 금 보합",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iVV9Uc2Y2alNKMEJlc1E0emlXLWpfcXJGazZrcnRXREdINm1fa1JpRzQ2NS1keVVtaXhLTnVUV1JnQmM2amtSU1d5UW91R05FVGtmRnZqcnQtRWlwNTVBb2owakRkamkxd3dHXzdB?oc=5",
       "source": "민심뉴스",
-      "time": "19시간 전",
+      "time": "23시간 전",
       "timestamp": 1798329660.0
+    },
+    {
+      "title": "금시세·금값 27일",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaNi1sWmpiSVhYeEJiNmQ2WDVHU0ZaZnliRGpYc2tSVTJydXR5S211b3FWRV8yTkxHNWtSQWhob2pVb1pGZlBLMXZndnhvZnlpb2c4YXExQ09YWmlTYWZ5c041b3Y?oc=5",
+      "source": "bnt뉴스",
+      "time": "23시간 전",
+      "timestamp": 1798329603.0
     },
     {
       "title": "반도체 이익 전망 3주째 하향…새해 코스피 반등 조건은",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OWFA0QkZqaXVOYjV4RFRjdTFEeTJTNkpvaVBrRzNDWHluY05mdjNHWDJFc0V5ZnJhWTctNHBONjVVYVBuVU5DU0lRWHhRSE03SnU5Uw?oc=5",
       "source": "이투데이",
-      "time": "19시간 전",
+      "time": "23시간 전",
       "timestamp": 1798329300.0
     },
     {
       "title": "오늘(12월 27일) 미국 달러 환율: 미국 달러는 2027년을 앞두고 강세를 유지하고 있습니다.",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQWZfaXAtZGZoTVNCM0ZpNmxqLU4teWVybFJ0eVQ2cWp5dzRjTE83cDJ2SFY2NTVTdkptWXNZUnN2eEw0RGpZS1BZclZNNkF0TzRGcC1qZ1hLQVAzc2N6b1BBNk5Uek40WXpGa2tNenFGaHlXYy1vSEJLZGJYQXVkNVNwczBxUmptdjk1bkxGY0wtdEpFNTBiT3FZdjQ?oc=5",
       "source": "Vietnam.vn",
-      "time": "19시간 전",
+      "time": "23시간 전",
       "timestamp": 1798328384.0
     },
     {
       "title": "오늘(12월 27일) 금 가격: SJC 금 가격은 상승 마감하며 큰 변동을 보이지 않았습니다.",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORklTSDU2N2VRa1M2MUwwQVd0MG1MNXlvMnl4YUFfOGRSbGdGMnNTcktZcGwtdEVZQUg0N0F3eWpSOGU4cDZLNkFoRm1qTGcwM0dJNktRQk95dk5EbEViZk5NZ3Z4ZzNYTlN2T1FIYmF4clkwdTliWTFfcFpHLUZBZHBiNzhfaEVjY1hxbFVR?oc=5",
       "source": "Vietnam.vn",
-      "time": "19시간 전",
+      "time": "23시간 전",
       "timestamp": 1798328380.0
     },
     {
       "title": "금 한 돈 101만원 찍더니 58만원대로…내년 반등도 변수",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1falF5dUdVZWRBTjNwRXktS1R0V2IzMjZUYUxuSG80QXJpOWlqRU1FRTJFaXQyV2FEbmlZMGVwUVppRkMyWkJvMGU3bw?oc=5",
       "source": "재경일보",
-      "time": "20시간 전",
+      "time": "23시간 전",
       "timestamp": 1798327380.0
-    },
-    {
-      "title": "오늘(12월 27일) 금 가격: 금값은 새해를 앞두고 정체 상태에 있습니다.",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPalNsamdtbWZRMkx4RnBVMExpdVltTmtDUWl4dGJEQUZQSEdKN0NoRzVCNlhzN1BrUzljZnNDRE5mSGVLX3RYVnBrNWdaVUE2bUpGZk5JNDk2c0wxd29XcW55N0tva1lxaVR2S0pseGU2QmlFelFTMWlkOThGd0pJc1JvZGw1dnM?oc=5",
-      "source": "Vietnam.vn",
-      "time": "20시간 전",
-      "timestamp": 1798324961.0
-    },
-    {
-      "title": "【미국 개장 전】 시장이 미국 CPI를 기다리는 가운데 코어위브 18% 이상 급등, 슈퍼마이크로컴퓨터 7% 이상 상승, 루멘텀 8% 이상 급등",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQX1NxSGw4d2dTdmJrdmtWeEU3UzVzMGxwSWQ1VlNSZ1pPY3RfdXBqS04xN2tmVTJQQVZmY29ZWk9naElkd09WRjFnZ2JZMlJ6bmNIWmNoQUNBeC01WjZlZmp5U2ZoRnF4czlrcWJTS0JabEZxa0NiMzNNNEZHcGxjMGZtWFl6eUFwWm5ISGlnb21rV2N3S1NYTk9NdFJlcFNSekRMUFIybkx5TE9xcmxfNGxDZUJqeC1uVS05OHhxVGdYczVyVlotR3hPbw?oc=5",
-      "source": "TradingKey",
-      "time": "21시간 전",
-      "timestamp": 1798323339.0
-    },
-    {
-      "title": "[뉴욕증시-주간전망] 안갯속 새해 문턱…산타 뒷심, 연준·칩 법안에 달렸다",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PVXFxa2E0NEdPbjBlX2g4M3ozXzJaN0IwbkFYbzd4Ui1lTl9vS1BWS2FyY2pBd1J3c2hPTGNjVGwtVEJuVUREZkJ5OEkwbWRJM2c?oc=5",
-      "source": "매일경제 마켓",
-      "time": "21시간 전",
-      "timestamp": 1798322400.0
-    },
-    {
-      "title": "백화점 3사, 내일부터 설 선물 사전예약 돌입…“최대 60% 할인”",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fUGtSUDNLSHhsenBKcUplRmt4V1U3RWhka2JEZkFocGtGQ1BYcFJmN3lWd2dHaDVJeGhHS1l4TXZ5cmlFUndzbWtYY09fSnB6VU9iOTlYSzBiY2JIdG1wag?oc=5",
-      "source": "마이데일리",
-      "time": "21시간 전",
-      "timestamp": 1798322097.0
-    },
-    {
-      "title": "[다음 주 증시 전망] '서명' 대기 셋째 날…배당 막차·의사록까지, 28일 개장 전 '5가지 체크포인트'",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nS29WcUNtUjhLOFVxelppbmY4MFZKY2VScm9Da3V0dmthdmtWZHNoWkdWRlE0b3RGYjQyTmloZENlVXY4WkdIWHRoR0ZnbzZ0dGlsUG5hVTRNWTlEX1dFQkpja1J3UTVtNVR1UWlMbw?oc=5",
-      "source": "톱뉴스",
-      "time": "21시간 전",
-      "timestamp": 1798320679.0
-    },
-    {
-      "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\"",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsTHh2QjQ4QmVZcWtvX2J1MllnMk1uZjRvYXd3SzhEUmUzZWxYUlJueHEwX2xfYkIyUzZ2U3pNVk4xZ0tGZjNvaFUwOXNiZjgtLXM0WFAxQmRWOVHSAWBBVV95cUxNNkJQd0Q4N3NjUnkwenFBbTJvWmoxZVlZWVBqTF9vdlpCalh3Qno5NHpweGhfY0VpQzgxZlR3ZUI2ZWRJeVZETV94ZGc1aExyd1lmbWNUUXQ1VkI4Tjh4TlQ?oc=5",
-      "source": "연합뉴스",
-      "time": "22시간 전",
-      "timestamp": 1798318025.0
     }
   ],
-  "total_count": 31
+  "total_count": 35
 }
